@@ -1,7 +1,6 @@
 {
     "keyboard_name": "fingery",
     "manufacturer": "Handwired",
-    "url": "",
     "maintainer": "qmk",
     "usb": {
         "vid": "0xFEED",
@@ -12,8 +11,8 @@
     "bootloader": "caterina",
     "diode_direction": "COL2ROW",
     "matrix_pins": {
-        "rows": ["C6", "E6", "B5"],
-        "cols": ["F4", "F5", "F6"]
+        "rows": ["B6", "E6", "B5"],
+        "cols": ["B1", "B3", "C6"]
     },
     "features": {
         "bootmagic": true,
@@ -22,7 +21,7 @@
         "console": false,
         "command": false,
         "nkro": true,
-        "oled": true
+        "oled": false
     },
     "tapping": {
         "term": 400,

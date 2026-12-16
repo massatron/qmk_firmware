@@ -11,10 +11,11 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 		[_CODER] = LAYOUT_pad(
 			KC_F5, KC_UP, KC_F10,
 			KC_LEFT, KC_DOWN, KC_RGHT,
-			KC_LCTL, TG(0), KC_RSFT
+			KC_LCTL, TG(1), KC_RSFT
 		)
 	};
 
+#ifdef OLED_ENABLE  // OLED turned off in keyboard.json: SCL pad (pin 3 / D0) is damaged
 bool oled_task_user(void) {
     switch (get_highest_layer(layer_state)) {
         case _NAV:
@@ -26,3 +27,4 @@ bool oled_task_user(void) {
     }
     return true;
 }
+#endif
