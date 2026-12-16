@@ -15,7 +15,7 @@
         "extrakey": true,
         "mousekey": true,
         "nkro": true,
-        "unicode": true
+        "unicodemap": true
     },
     "bootmagic": {
         "matrix": [1, 0]
