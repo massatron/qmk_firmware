@@ -15,7 +15,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 		)
 	};
 
-#ifdef OLED_ENABLE  // OLED turned off in keyboard.json: SCL pad (pin 3 / D0) is damaged
+#ifdef OLED_ENABLE
 bool oled_task_user(void) {
     switch (get_highest_layer(layer_state)) {
         case _NAV:

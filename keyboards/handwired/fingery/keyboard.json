@@ -21,7 +21,7 @@
         "console": false,
         "command": false,
         "nkro": true,
-        "oled": false
+        "oled": true
     },
     "tapping": {
         "term": 400,
